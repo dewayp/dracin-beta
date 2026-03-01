@@ -1,0 +1,36 @@
+{
+  "netshort": [
+    "contentType",
+    "groupId",
+    "contentName",
+    "contentModel",
+    "contentInfos",
+    "maxOffset",
+    "heatShowSwitch",
+    "freeEndTime",
+    "freeConfigId",
+    "hiddenName",
+    "highShowCount",
+    "contentRemark",
+    "reserveCount",
+    "completed"
+  ],
+  "melolo": [
+    "api_version",
+    "code",
+    "data",
+    "log_id",
+    "message"
+  ],
+  "melolo_data": [
+    "cell",
+    "has_more",
+    "next_offset",
+    "session_id"
+  ],
+  "shortmax": [
+    "status",
+    "total",
+    "results"
+  ]
+}

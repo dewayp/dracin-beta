@@ -1,0 +1,1435 @@
+{
+  "api_version": 2,
+  "code": 0,
+  "data": {
+    "cell": {
+      "algo": 1,
+      "book_page_type": 0,
+      "books": [],
+      "cell_data": [
+        {
+          "books": [
+            {
+              "abstract": "Johan Cakra, pekerja kantoran, yang mengaktifkan Sistem Om Dewa yang beri retur uang seribu kali lipat setiap membelanjakan lima keponakannya. Dia belanja dan siaran langsung bersama mereka. Saat ditantang Yosua Harun, dia balas dengan mobil mewah dan kartu kredit eksklusif. Pertemuannya dengan Bai Bingyan memicu peluang cinta.",
+              "age_gate": "18",
+              "author": "fanqie",
+              "book_id": "7582430701799083061",
+              "book_name": "Sistem Paman Super",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028},{\"ObjectId\":19,\"Dim\":10,\"Name\":\"Pemeran Utama Pria\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/e4a8d4812dce84ac045b979ed85983ba~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_MaleLead\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1625153599},{\"ObjectId\":712,\"Dim\":10,\"Name\":\"Komedi\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_comedy\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"tone\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740157594},{\"ObjectId\":701,\"Dim\":10,\"Name\":\"Imajinasi Perkotaan\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Urban_Imagination\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740154647},{\"ObjectId\":753,\"Dim\":10,\"Name\":\"Sistem\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_System\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652483}]",
+              "category_v2_ids": "701,19,721,753,712",
+              "color_dominate": "#201008",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "62.3M"
+                },
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 23,
+                  "stat_value": ""
+                }
+              ],
+              "create_time": "2025-12-11T03:03:40Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7582432886159068165",
+              "gender": "1",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "1",
+              "is_exclusive": "0",
+              "is_hot": "1",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1765422806",
+              "last_chapter_index": "83",
+              "last_publish_time": "1765513158",
+              "log_pb": {
+                "key_recommend_group_id": "7582430701799083061",
+                "media_info": "social_media_hit"
+              },
+              "media_id": "1761691552379918",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "recommend_reason": "Hit Media Sosial",
+              "serial_count": "83",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u756a\u8304",
+              "stat_infos": [
+                "Serangan balik",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/c5d8171c2b61a424abbcc427d4950ee7~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=nrq9ELzuSkW4NGJaZtQcjI26yzw%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Serangan balik\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Rian Mukti, hidup bersama kakek dengan mengais sampah, tiba-tiba menerima perjodohan dari keluarga kaya setelah kakeknya meninggal. Dibawa ke Gunung Agung untuk belajar seni bela diri, ia kembali setelah 13 tahun dengan niat membatalkan perjodohan tersebut.",
+              "age_gate": "18",
+              "author": "yinghuoyuedong",
+              "book_id": "7582512750572604469",
+              "book_name": "Sang Master Turun Gunung",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028},{\"ObjectId\":19,\"Dim\":10,\"Name\":\"Pemeran Utama Pria\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/e4a8d4812dce84ac045b979ed85983ba~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_MaleLead\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1625153599},{\"ObjectId\":703,\"Dim\":10,\"Name\":\"Fantasi perkotaan\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Urban_fantasy\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740154740},{\"ObjectId\":716,\"Dim\":10,\"Name\":\"Kekuatan super\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Superpower\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740499409}]",
+              "category_v2_ids": "703,19,721,716",
+              "color_dominate": "#382818",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "18.6M"
+                },
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 23,
+                  "stat_value": ""
+                }
+              ],
+              "create_time": "2025-12-11T08:22:04Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7582526729915206709",
+              "gender": "1",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "1",
+              "is_exclusive": "0",
+              "is_hot": "1",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1765444647",
+              "last_chapter_index": "66",
+              "last_publish_time": "1765538908",
+              "log_pb": {
+                "key_recommend_group_id": "7582512750572604469"
+              },
+              "media_id": "1690327828762025",
+              "novel_audit_mark_info": "{\"disclaimer\":{\"content_label\":[],\"fictional_warnings\":[],\"show_in_first\":false,\"special_disclaimers\":[],\"trigger_warning\":[\"Depiction of Acts of Serious Violence\"]}}",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "66",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u8424\u706b\u60a6\u52a8",
+              "stat_infos": [
+                "Serangan balik",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/096952126d276acdcc8f4cd23af8acc7~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=0UwXL9YEZb7cbdqt62e4uvETMlk%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Serangan balik\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Yovan, penerus Aliran Seribu Kayu, diremehkan istrinya, Jenna. Suatu hari, Jenna kehilangan jimat nyawanya dalam perjudian dan meminta bantuan. Demi menolongnya, Yovan turun ke meja judi, berpura-pura amatir, namun diam-diam mempertaruhkan segalanya untuk merebut kembali jimat yang menyangkut nyawa Jenna.",
+              "age_gate": "18",
+              "author": "fanqie",
+              "book_id": "7582070605378227253",
+              "book_name": "Jebakan di Meja Judi",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":745,\"Dim\":10,\"Name\":\"Identitas Tersembunyi\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_HiddenIdentity\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652305},{\"ObjectId\":19,\"Dim\":10,\"Name\":\"Pemeran Utama Pria\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/e4a8d4812dce84ac045b979ed85983ba~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_MaleLead\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1625153599},{\"ObjectId\":703,\"Dim\":10,\"Name\":\"Fantasi perkotaan\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Urban_fantasy\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740154740},{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028}]",
+              "category_v2_ids": "745,19,703,721",
+              "color_dominate": "#202818",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 23,
+                  "stat_value": ""
+                },
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "32.9M"
+                }
+              ],
+              "create_time": "2025-12-10T03:46:19Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7582081649517530117",
+              "gender": "1",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "1",
+              "is_exclusive": "0",
+              "is_hot": "1",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1765341043",
+              "last_chapter_index": "78",
+              "last_publish_time": "1766047218",
+              "log_pb": {
+                "key_recommend_group_id": "7582070605378227253",
+                "media_info": "social_media_hit"
+              },
+              "media_id": "1761691552379918",
+              "novel_audit_mark_info": "{\"disclaimer\":{\"content_label\":[\"Restricted Behavior Standards\"],\"fictional_warnings\":[],\"show_in_first\":false,\"special_disclaimers\":[],\"trigger_warning\":[\"Depiction of Acts of Serious Violence\"]}}",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "recommend_reason": "Hit Media Sosial",
+              "serial_count": "78",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u756a\u8304",
+              "stat_infos": [
+                "Identitas Tersembunyi",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/9513061bbf886c4bed34c04e032ec60d~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=Qj40EqI4noebhiNbfGE1svbqT30%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Identitas Tersembunyi\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Lisa masuk ke tubuh gadis kecil di hari dia genap dewasa. Tubuh ini milik anak yang selalu disiksa orang tuanya sampai mati kelaparan! Dia tiba-tiba minta tukar ayahnya jadi berandalan. Sebagai putri mahkota, melatih berandalan itu hal sepele.",
+              "age_gate": "18",
+              "author": "yinghuokuaichuang",
+              "book_id": "7543217293895928848",
+              "book_name": "Ayah Berandalan jadi CEO",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":754,\"Dim\":10,\"Name\":\"Ceo\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Ceo\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"character\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652500},{\"ObjectId\":697,\"Dim\":10,\"Name\":\"Bayi Lucu\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":1,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_CuteBabies\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740083647},{\"ObjectId\":2,\"Dim\":10,\"Name\":\"Romansa\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/ae4e5a8c44d152662be62f7916567d69~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/beb25ec9b9edae1b8b30c347a7848630~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/dc9166b1732abe67dbe1be188e33d7e3~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_Romance\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1607000379},{\"ObjectId\":761,\"Dim\":10,\"Name\":\"Drama Keluarga\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Family_Drama\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652677},{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028},{\"ObjectId\":715,\"Dim\":10,\"Name\":\"Swap Identitas\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_IdentitySwap\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740499386},{\"ObjectId\":36,\"Dim\":10,\"Name\":\"Time Travel\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/6a13b545772ef7b2d08d5f919336007c~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_Time_Travel\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"\",\"CreateTime\":1630500486}]",
+              "category_v2_ids": "697,2,761,754,721,715,36",
+              "color_dominate": "#807068",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "15.3M"
+                },
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 23,
+                  "stat_value": ""
+                }
+              ],
+              "create_time": "2025-08-27T10:55:37Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7543312165004905473",
+              "gender": "0",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "0",
+              "is_exclusive": "0",
+              "is_hot": "1",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1756352488",
+              "last_chapter_index": "66",
+              "last_publish_time": "1756461197",
+              "log_pb": {
+                "key_recommend_group_id": "7543217293895928848"
+              },
+              "media_id": "1781202562079924",
+              "novel_audit_mark_info": "{\"disclaimer\":{\"content_label\":[],\"fictional_warnings\":[],\"show_in_first\":false,\"special_disclaimers\":[],\"trigger_warning\":[\"Depiction of Acts of Serious Violence\"]}}",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "66",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u8424\u706b\u5feb\u521b",
+              "stat_infos": [
+                "Ceo",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/df9d027be4dc17df717aec683afee207~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=R6C3W%2BgC9K%2FaQJQ0jvpi1LJsgDg%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Ceo\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Jerry, Dewa Judi yang bertobat, dibunuh oleh muridnya. Ia lahir kembali sebagai Fendy, pecandu judi yang membuat keluarganya sengsara. Istrinya, Intan, yang bersumpah untuk menjauhi judi, terpaksa melanggar sumpahnya dan kembali ke meja judi demi Fendy. Kakak seperguruan Intan datang membantu. Namun, ia berencana merebut Intan.",
+              "age_gate": "18",
+              "author": "fanqie",
+              "book_id": "7582204628406651909",
+              "book_name": "Sang Mantan Dewa Judi",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":745,\"Dim\":10,\"Name\":\"Identitas Tersembunyi\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_HiddenIdentity\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652305},{\"ObjectId\":19,\"Dim\":10,\"Name\":\"Pemeran Utama Pria\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/e4a8d4812dce84ac045b979ed85983ba~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_MaleLead\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1625153599},{\"ObjectId\":702,\"Dim\":10,\"Name\":\"Kehidupan perkotaan\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":1,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Urban_life\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740154711},{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028},{\"ObjectId\":746,\"Dim\":10,\"Name\":\"Kelahiran kembali\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Rebirth\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652319}]",
+              "category_v2_ids": "745,19,702,721,746",
+              "color_dominate": "#282010",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 23,
+                  "stat_value": ""
+                },
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "50.9M"
+                }
+              ],
+              "create_time": "2025-12-10T12:26:24Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7582232554074278965",
+              "gender": "1",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "1",
+              "is_exclusive": "0",
+              "is_hot": "1",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1765472330",
+              "last_chapter_index": "80",
+              "last_publish_time": "1765472613",
+              "log_pb": {
+                "key_recommend_group_id": "7582204628406651909"
+              },
+              "media_id": "1761691552379918",
+              "novel_audit_mark_info": "{\"disclaimer\":{\"content_label\":[],\"fictional_warnings\":[],\"show_in_first\":false,\"special_disclaimers\":[],\"trigger_warning\":[\"Depiction of Acts of Serious Violence\"]}}",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "80",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u756a\u8304",
+              "stat_infos": [
+                "Identitas Tersembunyi",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/369dc6ed477944d5c24c9deedc088fba~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=fsgxkggZS7vsipgGAkiBYaAkk8o%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Identitas Tersembunyi\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Jiang Ruoshu, seorang selebgram ilmuwan abad ke-21, tiba-tiba masuk ke dunia novel sebagai permaisuri gendut tak dicintai. Dengan pengetahuan modern, ia menyingkirkan musuh, menciptakan inovasi bahkan bom, dan menaklukkan keluarga kerajaan. Dari permaisuri yang diremehkan, ia akhirnya meraih gelar, kekuasaan, dan puncak hidupnya!",
+              "age_gate": "18",
+              "author": "aiweiju",
+              "book_id": "7555808547691301941",
+              "book_name": "Balas Dendam Permaisuri Gendut",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":756,\"Dim\":10,\"Name\":\"Pemeran Utama Wanita Kuat\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Strong_Female_Lead\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"character\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652536},{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028},{\"ObjectId\":2,\"Dim\":10,\"Name\":\"Romansa\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/ae4e5a8c44d152662be62f7916567d69~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/beb25ec9b9edae1b8b30c347a7848630~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/dc9166b1732abe67dbe1be188e33d7e3~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_Romance\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1607000379},{\"ObjectId\":706,\"Dim\":10,\"Name\":\"Drama Periode\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":1,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Period_Drama\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740154850},{\"ObjectId\":757,\"Dim\":10,\"Name\":\"Royalti\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Royalty\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"character\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652556},{\"ObjectId\":36,\"Dim\":10,\"Name\":\"Time Travel\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/6a13b545772ef7b2d08d5f919336007c~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_Time_Travel\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"\",\"CreateTime\":1630500486}]",
+              "category_v2_ids": "756,706,2,757,721,36",
+              "color_dominate": "#302018",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "9.4M"
+                }
+              ],
+              "create_time": "2025-09-30T09:16:07Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7555929984653593661",
+              "gender": "0",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "0",
+              "is_exclusive": "0",
+              "is_hot": "0",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1759290872",
+              "last_chapter_index": "81",
+              "last_publish_time": "1760062126",
+              "log_pb": {
+                "key_recommend_group_id": "7555808547691301941"
+              },
+              "media_id": "1780125060391108",
+              "novel_audit_mark_info": "{}",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "81",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u7231\u5fae\u5267",
+              "stat_infos": [
+                "Pemeran Utama Wanita Kuat",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/eb234b25a850447a04760219c1b35377~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=L%2BvPg%2BfL9wZG4W99aShuONA81Cc%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Pemeran Utama Wanita Kuat\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Nadia, gadis kecil yang hidup di tempat pembuangan sampah, bertemu dengan seorang guru besar yang memberinya kemampuan sakti. Bersama tikus ajaib kecilnya, ia memulai perjalanan mencari delapan kakaknya yang telah sukses di berbagai bidang masing-masing. Akankah Nadia akhirnya berhasil bertemu kembali dengan keluarganya?",
+              "age_gate": "18",
+              "author": "fanqie",
+              "book_id": "7582476839151488005",
+              "book_name": "Jangan Ganggu Dia, Ada 8 Kakak",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":754,\"Dim\":10,\"Name\":\"Ceo\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Ceo\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"character\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652500},{\"ObjectId\":697,\"Dim\":10,\"Name\":\"Bayi Lucu\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":1,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_CuteBabies\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740083647},{\"ObjectId\":2,\"Dim\":10,\"Name\":\"Romansa\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/ae4e5a8c44d152662be62f7916567d69~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/beb25ec9b9edae1b8b30c347a7848630~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/dc9166b1732abe67dbe1be188e33d7e3~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_Romance\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1607000379},{\"ObjectId\":761,\"Dim\":10,\"Name\":\"Drama Keluarga\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Family_Drama\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652677},{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028}]",
+              "category_v2_ids": "697,2,761,754,721",
+              "color_dominate": "#382820",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "20.1M"
+                },
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 23,
+                  "stat_value": ""
+                }
+              ],
+              "create_time": "2025-12-11T06:02:43Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7582507680367905845",
+              "gender": "0",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "1",
+              "is_exclusive": "0",
+              "is_hot": "1",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1765441291",
+              "last_chapter_index": "80",
+              "last_publish_time": "1765942598",
+              "log_pb": {
+                "key_recommend_group_id": "7582476839151488005"
+              },
+              "media_id": "1761691552379918",
+              "novel_audit_mark_info": "{\"disclaimer\":{\"content_label\":[],\"fictional_warnings\":[],\"show_in_first\":false,\"special_disclaimers\":[],\"trigger_warning\":[\"Minor Physical Abuse (Milder)\"]}}",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "80",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u756a\u8304",
+              "stat_infos": [
+                "Ceo",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/3902e0b9ff84f3e4efc676c6632eab0f~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=DUd7gh9ihe9NXhl203aL85oWWOk%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Ceo\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Heri mencuri uang kakak iparnya untuk membiayai kuliah Tia, tetapi kemudian ditinggal dan dipermalukan. Setelah terlahir kembali, Heri membangun sistem pencarian pantai untuk menangkap hasil laut dan putus hubungan dengan Tia. Tia menyesal usai melihat Heri menjadi taipan pulau dan kembali padanya.",
+              "age_gate": "18",
+              "author": "fanqie",
+              "book_id": "7582229626638830645",
+              "book_name": "Tangkap Harta Karun di Kampung",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":700,\"Dim\":10,\"Name\":\"Tycoon\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Tycoon\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"character\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740154595},{\"ObjectId\":34,\"Dim\":10,\"Name\":\"Harem\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/f7d4785b37f339c693dc80b1a1092f14~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_Harem\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"\",\"CreateTime\":1630500457},{\"ObjectId\":19,\"Dim\":10,\"Name\":\"Pemeran Utama Pria\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/e4a8d4812dce84ac045b979ed85983ba~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_MaleLead\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1625153599},{\"ObjectId\":701,\"Dim\":10,\"Name\":\"Imajinasi Perkotaan\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Urban_Imagination\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740154647},{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028},{\"ObjectId\":746,\"Dim\":10,\"Name\":\"Kelahiran kembali\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Rebirth\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652319},{\"ObjectId\":753,\"Dim\":10,\"Name\":\"Sistem\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_System\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652483}]",
+              "category_v2_ids": "34,19,701,700,721,746,753",
+              "color_dominate": "#303040",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "31.9M"
+                },
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 23,
+                  "stat_value": ""
+                }
+              ],
+              "create_time": "2025-12-10T14:03:24Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7582277622189526069",
+              "gender": "1",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "1",
+              "is_exclusive": "0",
+              "is_hot": "1",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1765386671",
+              "last_chapter_index": "81",
+              "last_publish_time": "1765509585",
+              "log_pb": {
+                "key_recommend_group_id": "7582229626638830645"
+              },
+              "media_id": "1761691552379918",
+              "novel_audit_mark_info": "{\"disclaimer\":{\"content_label\":[],\"fictional_warnings\":[],\"show_in_first\":false,\"special_disclaimers\":[],\"trigger_warning\":[\"Depiction of Acts of Serious Violence\"]}}",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "81",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u756a\u8304",
+              "stat_infos": [
+                "Tycoon",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/35489877eaab51fc4fc4e9d3170918c7~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=jJNn%2BE2QUAEIaA%2FaBFazjJo6rOA%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Tycoon\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Rizky mendapat sistem role play. Tiap memerankan profesi, ia dapat hadiah. Saat jadi pekerja bangunan, ia mengira Lani Cahaya yang datang inspeksi adalah pekerja baru dan mengajaknya angkat bata. Lani kagum, ingin merekrutnya, tapi Rizky sering ganti profesi. Lani terus mengejar hingga mereka akhirnya menikah.",
+              "age_gate": "18",
+              "author": "fanqie",
+              "book_id": "7582546310805326853",
+              "book_name": "Bos Datang Malah diajak Nguli",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":734,\"Dim\":10,\"Name\":\"Bukan siapa-siapa\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Nobody\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"character\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740581935},{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028},{\"ObjectId\":19,\"Dim\":10,\"Name\":\"Pemeran Utama Pria\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/e4a8d4812dce84ac045b979ed85983ba~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_MaleLead\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1625153599},{\"ObjectId\":701,\"Dim\":10,\"Name\":\"Imajinasi Perkotaan\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Urban_Imagination\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740154647},{\"ObjectId\":763,\"Dim\":10,\"Name\":\"Lainnya\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":1,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_others\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1741205930},{\"ObjectId\":716,\"Dim\":10,\"Name\":\"Kekuatan super\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Superpower\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740499409},{\"ObjectId\":753,\"Dim\":10,\"Name\":\"Sistem\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_System\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652483}]",
+              "category_v2_ids": "701,19,763,734,721,716,753",
+              "color_dominate": "#d8a838",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "29.9M"
+                },
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 23,
+                  "stat_value": ""
+                }
+              ],
+              "create_time": "2025-12-11T10:32:18Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7582574430774103045",
+              "gender": "1",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "1",
+              "is_exclusive": "0",
+              "is_hot": "1",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1765455822",
+              "last_chapter_index": "80",
+              "last_publish_time": "1765590256",
+              "log_pb": {
+                "key_recommend_group_id": "7582546310805326853"
+              },
+              "media_id": "1761691552379918",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "80",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u756a\u8304",
+              "stat_infos": [
+                "Bukan siapa-siapa",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p19-novel-sign-sg.fizzopic.org/novel-images-sg/d73694f39084761e1595c2632e8030b6~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=BLYrX3WSRKYe2A7octCNZe7YrvA%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Bukan siapa-siapa\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Sani dilecehkan anak konglomerat dan saat membela diri, ia malah dituduh membunuh dan divonis hukuman mati. Demi menyelamatkan putrinya, Ani sengaja masuk ke penjara yang sama. Tujuh hari jelang eksekusi, ibu dan anak ini merancang pelarian yang nekat. Akankah mereka lolos sebelum waktunya habis?",
+              "age_gate": "18",
+              "author": "boyichuangwei",
+              "book_id": "7597294640873606197",
+              "book_name": "Tujuh Hari Terakhir",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":756,\"Dim\":10,\"Name\":\"Pemeran Utama Wanita Kuat\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Strong_Female_Lead\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"character\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652536},{\"ObjectId\":2,\"Dim\":10,\"Name\":\"Romansa\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/ae4e5a8c44d152662be62f7916567d69~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/beb25ec9b9edae1b8b30c347a7848630~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/dc9166b1732abe67dbe1be188e33d7e3~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_Romance\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1607000379},{\"ObjectId\":709,\"Dim\":10,\"Name\":\"Pertumbuhan Wanita\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":1,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Female_Growth\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740155072}]",
+              "category_v2_ids": "756,2,709",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "11.4M"
+                }
+              ],
+              "create_time": "2026-01-20T04:23:21Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7597296128756829189",
+              "gender": "0",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "0",
+              "is_exclusive": "0",
+              "is_hot": "0",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1768888756",
+              "last_chapter_index": "52",
+              "last_publish_time": "1768889340",
+              "log_pb": {
+                "key_recommend_group_id": "7597294640873606197"
+              },
+              "media_id": "17812025100709936",
+              "novel_audit_mark_info": "{\"disclaimer\":{\"content_label\":[],\"fictional_warnings\":[],\"show_in_first\":false,\"special_disclaimers\":[],\"trigger_warning\":[\"Depiction of Acts of Serious Violence\",\"Non-Consensual Sexual Act Involving Adult (Disclaimer)\",\"Sexual Harassment\"]}}",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "52",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u535a\u6613\u521b\u7ef4",
+              "stat_infos": [
+                "Pemeran Utama Wanita Kuat",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p19-novel-sign-sg.fizzopic.org/novel-images-sg/0a5e8680ba8c029d4f827ccb6fd493dd~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=2SboT09S0La%2BEuhXHhnx%2Fxmt7YY%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Pemeran Utama Wanita Kuat\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Titus Liton, orang hebat dari Dunia Peri, menghancurkan kultivasinya dan berkultivasi ulang di dunia kecil. Dia diselamatkan oleh Keluarga Liton setelah naga hitam pelindungnya kabur, tetapi dianggap sebagai orang bodoh karena ingatannya belum pulih.",
+              "age_gate": "18",
+              "author": "fanqie",
+              "book_id": "7582765080807214133",
+              "book_name": "Sesepuh Tertua yang Masih Muda",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":696,\"Dim\":10,\"Name\":\"Kembali\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":1,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Comeback\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740083542},{\"ObjectId\":19,\"Dim\":10,\"Name\":\"Pemeran Utama Pria\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/e4a8d4812dce84ac045b979ed85983ba~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_MaleLead\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1625153599},{\"ObjectId\":711,\"Dim\":10,\"Name\":\"Imajinasi Pria\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Male_Imagination\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740155146},{\"ObjectId\":719,\"Dim\":10,\"Name\":\"Amnesia\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_amnesia\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740579769},{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028},{\"ObjectId\":725,\"Dim\":10,\"Name\":\"Keluarga\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Family\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580467},{\"ObjectId\":726,\"Dim\":10,\"Name\":\"Tak terkalahkan\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Invincible\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580504},{\"ObjectId\":746,\"Dim\":10,\"Name\":\"Kelahiran kembali\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Rebirth\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652319},{\"ObjectId\":716,\"Dim\":10,\"Name\":\"Kekuatan super\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Superpower\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740499409}]",
+              "category_v2_ids": "696,19,711,719,721,725,726,746,716",
+              "color_dominate": "#402820",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "24.1M"
+                },
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 23,
+                  "stat_value": ""
+                }
+              ],
+              "create_time": "2025-12-12T00:41:14Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7582772142333234229",
+              "gender": "1",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "1",
+              "is_exclusive": "0",
+              "is_hot": "1",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1765501903",
+              "last_chapter_index": "91",
+              "last_publish_time": "1765709910",
+              "log_pb": {
+                "key_recommend_group_id": "7582765080807214133"
+              },
+              "media_id": "1761691552379918",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "91",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u756a\u8304",
+              "stat_infos": [
+                "Kembali",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/e3a741d42edd39063d78348ff1f8b58d~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=cNWdHlmVQDyWU6IWhL3jNtqYN7g%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Kembali\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Arief Sang Bayangan yang terluka karena perebutan harta sakti dunia dewa, diselamatkan oleh Putri Ayu yang yatim piatu. Bersama menuju Kota Indra, mereka melawan kejahatan dan mengungkap konspirasi Keluarga Kusuma. Di tengah pertarungan pedang dan sihir, keduanya tumbuh, saling percaya, dan bersama memecahkan misteri besar.",
+              "age_gate": "18",
+              "author": "mangzhong",
+              "book_id": "7597381198960151557",
+              "book_name": "Takdir Pedang dan Gadis Kesepian",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028},{\"ObjectId\":19,\"Dim\":10,\"Name\":\"Pemeran Utama Pria\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/e4a8d4812dce84ac045b979ed85983ba~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_MaleLead\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1625153599},{\"ObjectId\":711,\"Dim\":10,\"Name\":\"Imajinasi Pria\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Male_Imagination\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740155146},{\"ObjectId\":716,\"Dim\":10,\"Name\":\"Kekuatan super\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Superpower\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740499409},{\"ObjectId\":749,\"Dim\":10,\"Name\":\"Pembalasan dendam\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Revenge\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652387}]",
+              "category_v2_ids": "711,19,721,716,749",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "14.0M"
+                }
+              ],
+              "create_time": "2026-01-20T09:59:14Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7597387850107063297",
+              "gender": "1",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "0",
+              "is_exclusive": "0",
+              "is_hot": "0",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1768905029",
+              "last_chapter_index": "67",
+              "last_publish_time": "1769513260",
+              "log_pb": {
+                "key_recommend_group_id": "7597381198960151557"
+              },
+              "media_id": "2761691552379918",
+              "novel_audit_mark_info": "{\"disclaimer\":{\"content_label\":[],\"fictional_warnings\":[],\"show_in_first\":false,\"special_disclaimers\":[],\"trigger_warning\":[\"Depiction of Acts of Serious Violence\",\"Minor Physical Abuse (Milder)\",\"Violent Death, Accident or Mutilation\"]}}",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "67",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u8292\u79cd",
+              "stat_infos": [
+                "Serangan balik",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p19-novel-sign-sg.fizzopic.org/novel-images-sg/1dc92f286518d0f8277d01ca9e700b24~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=azm4QVkY5aaLtjwyFL3HGMARTkA%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Serangan balik\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Wulan terlempar ke zaman purba. Baru tiba, nyaris jadi mangsa binatang buas, untung Jaya menyelamatkannya. Jaya membawanya pulang dan mau dia menjadi istrinya! Wulan mengira suku primitif ini miskin dan keras. Tapi Jaya bukan hanya jago berburu, Ia memanjakannya dengan berbagai cara.",
+              "age_gate": "18",
+              "author": "yinghuoyuedong",
+              "book_id": "7532832859074071569",
+              "book_name": "Cinta dan Tombak Purba",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":699,\"Dim\":10,\"Name\":\"Cinta Setelah Pernikahan\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_LoveAfterMarriage\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740083987},{\"ObjectId\":2,\"Dim\":10,\"Name\":\"Romansa\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/ae4e5a8c44d152662be62f7916567d69~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/beb25ec9b9edae1b8b30c347a7848630~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/dc9166b1732abe67dbe1be188e33d7e3~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_Romance\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1607000379},{\"ObjectId\":695,\"Dim\":10,\"Name\":\"Cinta yang manis\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":1,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_sweetlove\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"tone\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740083363},{\"ObjectId\":47,\"Dim\":10,\"Name\":\"Romansa Fantasi\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/27ef17894c4772773739d7c1fe1dce03~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_Romance_Imagination\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"\",\"CreateTime\":1631071492},{\"ObjectId\":36,\"Dim\":10,\"Name\":\"Time Travel\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/6a13b545772ef7b2d08d5f919336007c~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_Time_Travel\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"\",\"CreateTime\":1630500486}]",
+              "category_v2_ids": "47,2,699,36,695",
+              "color_dominate": "#382010",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "3.2M"
+                }
+              ],
+              "create_time": "2025-07-30T11:18:43Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7532833340089437201",
+              "gender": "0",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "0",
+              "is_exclusive": "0",
+              "is_hot": "0",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1753874779",
+              "last_chapter_index": "50",
+              "last_publish_time": "1753880148",
+              "log_pb": {
+                "key_recommend_group_id": "7532832859074071569"
+              },
+              "media_id": "1690327828762025",
+              "novel_audit_mark_info": "{\"disclaimer\":{\"content_label\":[],\"fictional_warnings\":[],\"show_in_first\":false,\"special_disclaimers\":[],\"trigger_warning\":[\"Animal Death, Animal Mutilation or Slaughter (by other Animals)\"]}}",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "50",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u8424\u706b\u60a6\u52a8",
+              "stat_infos": [
+                "Cinta Setelah Pernikahan",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/308360244e89c270a043ae6d90ce31a8~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=YmlLqR9k8y3oegA8XaNSIU68AXQ%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Cinta Setelah Pernikahan\"]}",
+              "word_number": "1500"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Winny Septian, adalah utri dari keluarga terkaya di Kota Cisana. Dia menyembunyikan identitasnya demi suaminya, Cliff Gutama. Dia membantu suaminya mendirikan perusahaan serta menghasilkan banyak uang. Namun, siapa sangka, hal pertama yang dilakukan suaminya setelah menjadi miliarder adalah membawa pulang selingkuhannya, meminta cerai dari Winny, serta mengusir Winny dari rumah mereka. Marah dengan pengkhianatan itu, Winny memanggil tiga kakak lelakinya yang berpengaruh. Dia bertekad untuk menunjukkan kepada keluarga Gutama status dirinya yang tidak tergapai oleh keluarga Gutama.",
+              "age_gate": "18",
+              "author": "fanqie",
+              "book_id": "7423279046311545857",
+              "book_name": "Dimanja Tiga Kakak Super setelah Cerai",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":756,\"Dim\":10,\"Name\":\"Pemeran Utama Wanita Kuat\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Strong_Female_Lead\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"character\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652536},{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028},{\"ObjectId\":709,\"Dim\":10,\"Name\":\"Pertumbuhan Wanita\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":1,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Female_Growth\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740155072},{\"ObjectId\":749,\"Dim\":10,\"Name\":\"Pembalasan dendam\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Revenge\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652387}]",
+              "category_v2_ids": "756,709,721,749",
+              "color_dominate": "#f0e0c8",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "6.2M"
+                },
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 22,
+                  "stat_value": ""
+                }
+              ],
+              "create_time": "2024-10-08T05:53:58Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7423279365615520784",
+              "gender": "0",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "0",
+              "is_exclusive": "1",
+              "is_hot": "0",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1728366989",
+              "last_chapter_index": "80",
+              "last_publish_time": "1728366989",
+              "log_pb": {
+                "key_recommend_group_id": "7423279046311545857"
+              },
+              "media_id": "1761691552379910",
+              "novel_audit_mark_info": "{}",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "80",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u756a\u8304",
+              "stat_infos": [
+                "Pemeran Utama Wanita Kuat",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/e88feda73dbead79a7ccb4968f9b5ab8~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=UvgXs2VYRLq21RAHfwuM0KUaq60%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Pemeran Utama Wanita Kuat\"]}",
+              "word_number": "2400"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Di tengah kekacauan, Rama terbangun di tubuh seorang penjudi miskin, hanya ditemani Istri Indah dan adik ipar cantik. Saat hidup makin sulit, Indah tiba-tiba menyajikan bubur hangat dengan senyum misterius. Melihat luka di wajah istrinya dan sistem yang memperingatkan bahaya, Rama mulai curiga.",
+              "age_gate": "18",
+              "author": "yuewen",
+              "book_id": "7603687954728356917",
+              "book_name": "Curiga Istri Cantik",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028},{\"ObjectId\":19,\"Dim\":10,\"Name\":\"Pemeran Utama Pria\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/e4a8d4812dce84ac045b979ed85983ba~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_MaleLead\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1625153599},{\"ObjectId\":708,\"Dim\":10,\"Name\":\"Drama Sejarah\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Historical_Drama\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740155029},{\"ObjectId\":716,\"Dim\":10,\"Name\":\"Kekuatan super\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Superpower\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740499409},{\"ObjectId\":753,\"Dim\":10,\"Name\":\"Sistem\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_System\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652483},{\"ObjectId\":36,\"Dim\":10,\"Name\":\"Time Travel\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/6a13b545772ef7b2d08d5f919336007c~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_Time_Travel\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"\",\"CreateTime\":1630500486}]",
+              "category_v2_ids": "708,19,721,716,753,36",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "24.0M"
+                },
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 18,
+                  "stat_value": ""
+                }
+              ],
+              "create_time": "2026-02-06T09:52:40Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7604769642845834257",
+              "gender": "1",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "0",
+              "is_exclusive": "0",
+              "is_hot": "1",
+              "is_native": "0",
+              "is_new_book": "1",
+              "language": "id",
+              "last_chapter_first_pass_time": "1770715424",
+              "last_chapter_index": "73",
+              "last_publish_time": "1770730718",
+              "log_pb": {
+                "key_recommend_group_id": "7603687954728356917"
+              },
+              "media_id": "1781202552379924",
+              "novel_audit_mark_info": "{\"disclaimer\":{\"content_label\":[],\"fictional_warnings\":[],\"show_in_first\":false,\"special_disclaimers\":[],\"trigger_warning\":[\"Acceptable Depiction of Suicide\"]}}",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "73",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u9605\u6587",
+              "stat_infos": [
+                "Serangan balik",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/c49bc112541f7ca34a1f1afea3cab13a~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=BJj8E579tDJxQl6UZQyIbd5Ja34%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Serangan balik\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Indira, gadis genius yang difitnah dan dikirim ke rumah sakit jiwa oleh keluarga dan Laras, bangkit menjadi sosok kuat. Setelah keluar, ia lawan perlakuan buruk keluarga, bongkar kebusukan Laras di Pesta Juara Nasional dan ungkap identitas geniusnya. Keluarganya menyesal, tapi Indira meninggalkan mereka dan hidup mandiri.",
+              "age_gate": "18",
+              "author": "xiguachuangxiang",
+              "book_id": "7599511186308074501",
+              "book_name": "Balas Dendam Sang Putri Genius",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":756,\"Dim\":10,\"Name\":\"Pemeran Utama Wanita Kuat\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Strong_Female_Lead\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"character\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652536},{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028},{\"ObjectId\":2,\"Dim\":10,\"Name\":\"Romansa\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/ae4e5a8c44d152662be62f7916567d69~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/beb25ec9b9edae1b8b30c347a7848630~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/dc9166b1732abe67dbe1be188e33d7e3~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_Romance\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1607000379},{\"ObjectId\":709,\"Dim\":10,\"Name\":\"Pertumbuhan Wanita\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":1,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Female_Growth\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740155072},{\"ObjectId\":715,\"Dim\":10,\"Name\":\"Swap Identitas\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_IdentitySwap\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740499386},{\"ObjectId\":749,\"Dim\":10,\"Name\":\"Pembalasan dendam\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Revenge\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652387}]",
+              "category_v2_ids": "756,2,709,721,715,749",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 23,
+                  "stat_value": ""
+                },
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "21.3M"
+                }
+              ],
+              "create_time": "2026-01-26T03:44:41Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7599515766056029200",
+              "gender": "0",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "0",
+              "is_exclusive": "0",
+              "is_hot": "1",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1769400493",
+              "last_chapter_index": "52",
+              "last_publish_time": "1769769897",
+              "log_pb": {
+                "key_recommend_group_id": "7599511186308074501"
+              },
+              "media_id": "17812025090799927",
+              "novel_audit_mark_info": "{\"disclaimer\":{\"content_label\":[],\"fictional_warnings\":[],\"show_in_first\":true,\"special_disclaimers\":[],\"trigger_warning\":[\"Depiction of Acts of Serious Violence\"]}}",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "52",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u897f\u74dc\u521b\u60f3",
+              "stat_infos": [
+                "Pemeran Utama Wanita Kuat",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/493cf90c7619165d7ab3979a77a441e7~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=ta5Pt1pJnaRWHRH9PZvx%2Bm8Vo58%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Pemeran Utama Wanita Kuat\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Danny, ayah Cindy, adalah pejudi yang payah. Sementara itu, Cindy berguru di kota agar bisa menang judi. Setelah itu, Cindy pulang dengan tabungannya dan minta diajak berjudi. Kemudian, Cindy bermain dan mengalahkan Gultom dengan ilmunya. Cindy membiarkan dia lengah lalu berusaha menebus kekalahan ayahnya.",
+              "age_gate": "18",
+              "author": "kuaichuang",
+              "book_id": "7555784648874265653",
+              "book_name": "Cindy si Cerdik",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":756,\"Dim\":10,\"Name\":\"Pemeran Utama Wanita Kuat\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Strong_Female_Lead\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"character\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652536},{\"ObjectId\":745,\"Dim\":10,\"Name\":\"Identitas Tersembunyi\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_HiddenIdentity\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740652305},{\"ObjectId\":2,\"Dim\":10,\"Name\":\"Romansa\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/ae4e5a8c44d152662be62f7916567d69~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/beb25ec9b9edae1b8b30c347a7848630~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/dc9166b1732abe67dbe1be188e33d7e3~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_Romance\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1607000379},{\"ObjectId\":709,\"Dim\":10,\"Name\":\"Pertumbuhan Wanita\",\"ExternalDesc\":\"\",\"Gender\":0,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":1,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Female_Growth\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740155072},{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028}]",
+              "category_v2_ids": "745,709,756,2,721",
+              "color_dominate": "#985838",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "12.6M"
+                },
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 23,
+                  "stat_value": ""
+                }
+              ],
+              "create_time": "2025-09-30T07:43:23Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7555785212051852349",
+              "gender": "0",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "0",
+              "is_exclusive": "0",
+              "is_hot": "1",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1759218438",
+              "last_chapter_index": "60",
+              "last_publish_time": "1759218540",
+              "log_pb": {
+                "key_recommend_group_id": "7555784648874265653"
+              },
+              "media_id": "3697730828762028",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "60",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u5feb\u521b",
+              "stat_infos": [
+                "Pemeran Utama Wanita Kuat",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p16-novel-sign-sg.fizzopic.org/novel-images-sg/a3bf8f753d6cf79daadf4cb4ae3365ec~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=07pA6Z1O9aUr%2F4NNusVb7McXHdI%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Pemeran Utama Wanita Kuat\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        },
+        {
+          "books": [
+            {
+              "abstract": "Fendi, pemuda malang yang ditinggal pacar dan hidup penuh kesulitan, mendapatkan sepasang mata ajaib dari kakek misterius. Dari taruhan batu giok hingga lelang barang antik, dia pun sukses besar. Mantan pacar dan anak orang kaya kini hanya bisa kagum melihat kebangkitannya.",
+              "age_gate": "18",
+              "author": "fanqie",
+              "book_id": "7582476204519722037",
+              "book_name": "Si Mata Tembus Pandang",
+              "book_status": "1",
+              "book_type": "2",
+              "category_info": "[{\"ObjectId\":721,\"Dim\":10,\"Name\":\"Serangan balik\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_counterattack\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740580028},{\"ObjectId\":19,\"Dim\":10,\"Name\":\"Pemeran Utama Pria\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/e4a8d4812dce84ac045b979ed85983ba~tplv-noop.image\\\",\\\"large_icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\",\\\"back_image\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/315f6e93f8742796cd8229a1243cc55f~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_MaleLead\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"genre\\\"}\",\"OpUser\":\"\",\"CreateTime\":1625153599},{\"ObjectId\":701,\"Dim\":10,\"Name\":\"Imajinasi Perkotaan\",\"ExternalDesc\":\"\",\"Gender\":1,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Urban_Imagination\",\"InExperiment\":false,\"MainCategory\":true,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"theme\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740154647},{\"ObjectId\":716,\"Dim\":10,\"Name\":\"Kekuatan super\",\"ExternalDesc\":\"\",\"Gender\":2,\"Status\":1,\"AppId\":4171,\"Extra\":\"{\\\"for_publication\\\":0,\\\"icon\\\":\\\"http://p16-novel-sg.ibyteimg.com/novel-static-sg/81edaf0701d9e369d18c1fe1ae5aff19~tplv-noop.image\\\"}\",\"NameStarlingKey\":\"genrename_drama_Superpower\",\"InExperiment\":false,\"MainCategory\":false,\"ExtraInfo\":\"{\\\"group_id\\\":0,\\\"dim_name\\\":\\\"trope\\\"}\",\"OpUser\":\"zhonglirong\",\"CreateTime\":1740499409}]",
+              "category_v2_ids": "701,19,721,716",
+              "color_dominate": "#382810",
+              "comic_show_type": "0",
+              "copyright_info": "",
+              "cover_stat_infos": [
+                {
+                  "stat_data_position": 3,
+                  "stat_type": 6,
+                  "stat_value": "27.5M"
+                },
+                {
+                  "stat_data_position": 1,
+                  "stat_type": 23,
+                  "stat_value": ""
+                }
+              ],
+              "create_time": "2025-12-11T06:00:15Z",
+              "creation_status": "0",
+              "first_chapter_item_id": "7582496339020221493",
+              "gender": "1",
+              "genre": "203",
+              "in_bookshelf": "0",
+              "is_dubbed": "1",
+              "is_exclusive": "0",
+              "is_hot": "1",
+              "is_native": "0",
+              "is_new_book": "0",
+              "language": "id",
+              "last_chapter_first_pass_time": "1765438324",
+              "last_chapter_index": "78",
+              "last_publish_time": "1765532492",
+              "log_pb": {
+                "key_recommend_group_id": "7582476204519722037"
+              },
+              "media_id": "1761691552379918",
+              "novel_text_type": "0",
+              "original_language": "zh",
+              "platform": "7",
+              "read_count": "0",
+              "serial_count": "78",
+              "show_creation_status": "Selesai",
+              "show_creation_status_v2": "{\"detail_scene\":[\"Selesai\",\"Status\"],\"other_scene\":\"Selesai\"}",
+              "source": "\u756a\u8304",
+              "stat_infos": [
+                "Serangan balik",
+                "Selesai"
+              ],
+              "sub_abstract": "",
+              "thumb_url": "https://p19-novel-sign-sg.fizzopic.org/novel-images-sg/899d4e661ddcce8c64494a91288fe34a~tplv-resize:570:810.heic?rk3s=95ec04ee&x-expires=1774051520&x-signature=geNH4FEArF%2Bw99Qhie0mNR79Hp4%3D",
+              "total_price": "",
+              "tts_status": "0",
+              "type": "0",
+              "visibility_age_gate": "18",
+              "web_infos": "{\"stat_infos\":[\"Serangan balik\"]}",
+              "word_number": "0"
+            }
+          ],
+          "cell_dislike_type": 1,
+          "channel_id": 94349620984,
+          "client_log_module_name": "Trending",
+          "english_name": "Trending",
+          "id": "",
+          "name": "",
+          "operation_type": 0,
+          "show_type": 1002,
+          "use_recommend": false
+        }
+      ],
+      "cell_style": 4,
+      "cell_type": 13,
+      "channel_id": 94349620984,
+      "cid": "0",
+      "client_log_module_name": "Trending",
+      "english_name": "Trending",
+      "has_more": true,
+      "id": "7450059162446200848",
+      "main_index": 0,
+      "name": "Trending",
+      "next_num": 18,
+      "next_offset": 38,
+      "operation_type": 1,
+      "rank_card_infos": [],
+      "show_category_setting": true,
+      "show_type": 1001,
+      "tags": [],
+      "ug_cards": [],
+      "url": "worldance645713://lynxview?surl=https%3A%2F%2Fapi.tmtreader.com%2Fworldance%2Flynx%2Ffeoffline%2Fdrama_lynx%2Fplaylet-list%2Ftemplate.js%3Ftab_scene%3D3%26stick_ids%3D7582430701799083061%2C7582512750572604469%2C7582070605378227253%2C7543217293895928848%2C7582204628406651909%2C7555808547691301941%2C7582476839151488005%2C7582229626638830645%2C7582546310805326853%2C7597294640873606197%2C7582765080807214133%2C7597381198960151557%2C7532832859074071569%2C7423279046311545857%2C7603687954728356917%2C7599511186308074501%2C7555784648874265653%2C7582476204519722037%26display_position%3D-1%26cell_id%3D7450059162446200848%26session_id%3D20263117203476&use_spark=1&hide_nav_bar=1&trans_status_bar=1&status_font_mode=light&loadingButHideByFront=1&use_forest=1&channel=drama_lynx&bundle=playlet-list/template.js",
+      "use_recommend": true
+    },
+    "has_more": true,
+    "next_offset": 38,
+    "session_id": "20263117203476"
+  },
+  "log_id": "2026030117200316391443BF8D6CC48EE8",
+  "message": "success"
+}

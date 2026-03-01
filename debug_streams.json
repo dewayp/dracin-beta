@@ -1,0 +1,4 @@
+{
+  "shortmax_err": "Traceback (most recent call last):\n  File \"F:\\dramarosi\\test_streams.py\", line 13, in <module>\n    sl = fetch_json('https://api.sansekai.my.id/api/shortmax/latest')['data'][0]\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\nKeyError: 'data'\n",
+  "reelshort_err": "Traceback (most recent call last):\n  File \"F:\\dramarosi\\test_streams.py\", line 21, in <module>\n    rl = fetch_json('https://api.sansekai.my.id/api/reelshort/foryou')['data'][0]\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^\nKeyError: 0\n"
+}

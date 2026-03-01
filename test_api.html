@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Test API</title>
+</head>
+
+<body>
+    <pre id="log"></pre>
+    <script>
+        const log = document.getElementById('log');
+        async function run() {
+            try {
+                // Netshort
+                const n_fy = await fetch('https://api.sansekai.my.id/api/netshort/foryou').then(r => r.json());
+                let n_id = '1894598206267256834';
+                try {
+                    n_id = n_fy.data[0].shortPlayId || n_fy.contentInfos[0].shortPlayId;
+                } catch (e) { }
+                const n_ep = await fetch('https://api.sansekai.my.id/api/netshort/allepisode?shortPlayId=' + n_id).then(r => r.json());
+
+                // Melolo
+                const m_fy = await fetch('https://api.sansekai.my.id/api/melolo/foryou').then(r => r.json());
+                let m_id = '7583531888644459525';
+                try {
+                    m_id = m_fy.data[0].book_id || m_fy.data[0].id;
+                } catch (e) { }
+                const m_dt = await fetch('https://api.sansekai.my.id/api/melolo/detail?bookId=' + m_id).then(r => r.json());
+
+                // Shortmax
+                const s_lt = await fetch('https://api.sansekai.my.id/api/shortmax/latest').then(r => r.json());
+                let s_id = '2132';
+                try {
+                    s_id = s_lt.data[0].shortPlayId;
+                } catch (e) { }
+                const s_ep = await fetch('https://api.sansekai.my.id/api/shortmax/episode?shortPlayId=' + s_id + '&episodeNumber=1').then(r => {
+                    if (!r.ok) return r.statusText;
+                    return r.json();
+                });
+
+                // Reelshort
+                const r_fy = await fetch('https://api.sansekai.my.id/api/reelshort/foryou').then(r => r.json());
+                let r_id = '11306';
+                try {
+                    r_id = r_fy.data[0].id;
+                } catch (e) { }
+                const r_ep = await fetch('https://api.sansekai.my.id/api/reelshort/episode?id=' + r_id + '&episode=1').then(r => {
+                    if (!r.ok) return r.statusText;
+                    return r.json();
+                });
+
+                const out = {
+                    netshort_ep_sample: n_ep.data ? n_ep.data[0] : (Array.isArray(n_ep) ? n_ep[0] : n_ep),
+                    melolo_detail_sample: (() => {
+                        try { return m_dt.data.video_data.video_list[0]; } catch (e) { return m_dt; }
+                    })(),
+                    shortmax_stream: s_ep,
+                    reelshort_stream: r_ep
+                };
+                log.textContent = JSON.stringify(out, null, 2);
+            } catch (e) {
+                log.textContent = "Error: " + e.message;
+            }
+        }
+        run();
+    </script>
+</body>
+
+</html>

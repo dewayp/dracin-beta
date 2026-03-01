@@ -1,0 +1,28 @@
+{
+  "name": "DRAMAROSI - Nonton Drama Pendek",
+  "short_name": "DRAMAROSI",
+  "description": "Nonton drama pendek pilihan terbaik, dioptimalkan untuk perangkat mobile dan performa sangat cepat.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#0a0a0c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

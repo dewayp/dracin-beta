@@ -1,0 +1,247 @@
+/* --- Custom Video Player --- */
+.video-container {
+    width: 100%;
+    position: relative;
+    background: #000;
+    /* Aspect ratio 9:16 for short dramas, but allow flexibility */
+    aspect-ratio: 9/16;
+    max-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* If desktop or fullscreen, handle differently */
+@media (min-width: 600px) {
+    .video-container {
+        aspect-ratio: 16/9;
+    }
+}
+
+.video-container:-webkit-full-screen {
+    width: 100vw;
+    height: 100vh;
+    max-height: none;
+    aspect-ratio: auto;
+}
+
+.video-container:fullscreen {
+    width: 100vw;
+    height: 100vh;
+    max-height: none;
+    aspect-ratio: auto;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #000;
+}
+
+.player-controls {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7) 0%, transparent 20%, transparent 70%, rgba(0, 0, 0, 0.8) 100%);
+    opacity: 1;
+    transition: opacity 0.4s ease;
+    z-index: 10;
+}
+
+.player-controls.idle {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.player-header {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    gap: 15px;
+}
+
+.player-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.player-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+.btn-huge {
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    border: none;
+    color: #fff;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-huge .material-icons-round {
+    font-size: 40px;
+}
+
+.btn-huge:active {
+    transform: scale(0.9);
+}
+
+.player-bottom {
+    padding: 15px;
+}
+
+.progress-bar-wrapper {
+    margin-bottom: 10px;
+}
+
+.seek-slider {
+    width: 100%;
+    -webkit-appearance: none;
+    background: transparent;
+    outline: none;
+    height: 4px;
+    border-radius: 2px;
+    cursor: pointer;
+    margin-bottom: 8px;
+}
+
+.seek-slider::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 4px;
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.seek-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 12px;
+    width: 12px;
+    border-radius: 50%;
+    background: var(--accent-primary);
+    cursor: pointer;
+    margin-top: -4px;
+    box-shadow: 0 0 10px var(--accent-glow);
+}
+
+.progress-time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: #fff;
+    font-weight: 500;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.controls-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.vol-slider {
+    width: 80px;
+    -webkit-appearance: none;
+    background: transparent;
+    height: 4px;
+    border-radius: 2px;
+}
+
+.vol-slider::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 2px;
+}
+
+.vol-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 12px;
+    width: 12px;
+    border-radius: 50%;
+    background: #fff;
+    margin-top: -4px;
+}
+
+@media (max-width: 400px) {
+    .vol-slider {
+        display: none;
+    }
+}
+
+.spacer {
+    flex: 1;
+}
+
+.player-spinner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 5;
+}
+
+/* Episodes Section Below Player */
+.player-episodes-section {
+    padding: 20px;
+    background: var(--bg-dark);
+}
+
+.episode-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.episode-header h3 {
+    font-size: 1.1rem;
+}
+
+.episode-header span {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.episode-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    max-height: 30vh;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+@media (max-width: 400px) {
+    .episode-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.episode-grid::-webkit-scrollbar {
+    width: 4px;
+}
+
+.episode-grid::-webkit-scrollbar-thumb {
+    background: var(--bg-surface-light);
+    border-radius: 4px;
+}

@@ -1,0 +1,5 @@
+{
+  "netshort_err": "Traceback (most recent call last):\n  File \"F:\\dramarosi\\test_api.py\", line 13, in <module>\n    nl = fetch_json('https://api.sansekai.my.id/api/netshort/foryou')['data'][0]\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\nKeyError: 'data'\n",
+  "melolo_err": "Traceback (most recent call last):\n  File \"F:\\dramarosi\\test_api.py\", line 24, in <module>\n    ml = fetch_json('https://api.sansekai.my.id/api/melolo/foryou')['data'][0]\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^\nKeyError: 0\n",
+  "shortmax_err": "Traceback (most recent call last):\n  File \"F:\\dramarosi\\test_api.py\", line 36, in <module>\n    sl = fetch_json('https://api.sansekai.my.id/api/shortmax/latest')['data'][0]\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\nKeyError: 'data'\n"
+}
